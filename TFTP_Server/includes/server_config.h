@@ -1,0 +1,10 @@
+#ifndef SERVER_CONFIG_H
+#define SERVER_CONFIG_H
+
+#define SERVER_PORT 1069U
+#define FIRST_TRANSFER_PORT 20000U
+#define LAST_TRANSFER_PORT 29999U
+#define SERVER_FOLDER "server_files"
+#define MAX_ACTIVE_TRANSFERS 100U
+
+#endif
